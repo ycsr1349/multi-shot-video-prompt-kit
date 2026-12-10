@@ -70,6 +70,24 @@ This repo is the open part of that work. If you only want the calculator, take t
 
 Prompt blocks, camera vocabulary for a particular genre, or a corrected rate for a provider you actually use — all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Small, specific additions with a worked example get merged fastest.
 
+## Citing or embedding it
+
+Writing about AI video costs, shot lists or reference budgets? Link whichever is more useful:
+
+```html
+<a href="https://ycsr1349.github.io/multi-shot-video-prompt-kit/calculator/">Multi-Shot Video Cost Calculator</a>
+```
+
+Or drop the calculator straight into a page — it's one file, no dependencies, no tracking:
+
+```html
+<iframe src="https://ycsr1349.github.io/multi-shot-video-prompt-kit/calculator/"
+        width="100%" height="900" style="border:1px solid #e4e6ec;border-radius:12px"
+        loading="lazy" title="Multi-Shot Video Cost Calculator"></iframe>
+```
+
+Attribution isn't required under MIT, but if you're quoting the rate table, a link back to `https://wanmint.com/pricing` is the honest thing to do — that's where the numbers come from, and they change.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Prompt text in `prompts/` is also MIT; use it commercially, no attribution required.

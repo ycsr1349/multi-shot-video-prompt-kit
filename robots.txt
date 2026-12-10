@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ycsr1349.github.io/multi-shot-video-prompt-kit/sitemap.xml
