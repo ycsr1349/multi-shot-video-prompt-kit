@@ -16,6 +16,8 @@ Single-clip prompting gets you a nice five seconds. A 45-second ad or a vertical
 
 Nothing here calls an API. There are no keys and nothing to install.
 
+**Hosted calculator:** <https://ycsr1349.github.io/multi-shot-video-prompt-kit/calculator/> — no login, no signup, works offline once loaded.
+
 ---
 
 ## Quick start
@@ -26,7 +28,7 @@ Nothing here calls an API. There are no keys and nothing to install.
 python3 scripts/cost.py --shots 8 --seconds 5 --resolution 720p --credits-price 4.99 --credits 250
 ```
 
-Or open `calculator/index.html` in a browser and change the numbers there.
+Or open the [hosted calculator](https://ycsr1349.github.io/multi-shot-video-prompt-kit/calculator/) — or `calculator/index.html` locally — and change the numbers there.
 
 **Then build the shot list.** Copy `prompts/45s-product-ad.md`, fill in one row per shot, and only after the list reads like a storyboard start generating.
 
